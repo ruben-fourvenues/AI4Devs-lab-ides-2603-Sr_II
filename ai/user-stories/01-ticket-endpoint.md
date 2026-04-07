@@ -33,14 +33,16 @@ Realizar cada tarea antes de pasar a la siguiente. **Esta fase está completada*
 
 ## Fase B — Implementación
 
+Código principal: `backend/src/candidates/`, `backend/src/middleware/errorHandler.ts`, `backend/src/prisma.ts`, montaje en `backend/src/index.ts`. Tests: `backend/src/tests/app.test.ts`, variables de entorno de prueba en `backend/jest.setup.ts`.
+
 | # | Tarea | Estado |
 |---|--------|--------|
-| B.1 | Router `candidates` y montaje bajo `/api` en Express; middleware JSON solo donde aplique (no sustituye multipart en POST). | Pendiente |
-| B.2 | `POST /api/candidates`: parseo multipart, validación, escritura en Prisma, guardado de fichero bajo `CV_UPLOAD_DIR` si hay CV. | Pendiente |
-| B.3 | `GET /api/candidates` y `GET /api/candidates/:id` devolviendo el DTO público documentado. | Pendiente |
-| B.4 | Mapeo de errores (validación, Prisma `P2002`, tamaño/MIME, 500 genérico) al formato §7 del contrato. | Pendiente |
-| B.5 | CORS para `http://localhost:3000` en desarrollo (y/o documentar `proxy` en frontend). | Pendiente |
-| B.6 | Pruebas automatizadas mínimas (p. ej. supertest) o manuales según estándar del repo; alinear test existente de `GET /` con el mensaje real del servidor. | Pendiente |
+| B.1 | Router `candidates` y montaje bajo `/api` en Express; middleware JSON solo donde aplique (no sustituye multipart en POST). | Hecho |
+| B.2 | `POST /api/candidates`: parseo multipart, validación, escritura en Prisma, guardado de fichero bajo `CV_UPLOAD_DIR` si hay CV. | Hecho |
+| B.3 | `GET /api/candidates` y `GET /api/candidates/:id` devolviendo el DTO público documentado. | Hecho |
+| B.4 | Mapeo de errores (validación, Prisma `P2002`, tamaño/MIME, 500 genérico) al formato §7 del contrato. | Hecho |
+| B.5 | CORS para `http://localhost:3000` en desarrollo (y/o documentar `proxy` en frontend). | Hecho |
+| B.6 | Pruebas automatizadas mínimas (p. ej. supertest) o manuales según estándar del repo; alinear test existente de `GET /` con el mensaje real del servidor. | Hecho |
 | B.7 | Opcional: exponer OpenAPI/Swagger UI alineado con [§11](../docs/api-rest-candidatos.md). | Pendiente |
 
 ---
