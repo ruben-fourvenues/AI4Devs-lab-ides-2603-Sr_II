@@ -15,7 +15,7 @@ const port = 3010;
 
 app.use(
   cors({
-    origin: 'http://localhost:3000',
+    origin: 'http://localhost:3020',
     credentials: true,
   }),
 );

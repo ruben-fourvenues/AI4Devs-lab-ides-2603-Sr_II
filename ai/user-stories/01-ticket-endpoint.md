@@ -41,7 +41,7 @@ Código principal: `backend/src/candidates/`, `backend/src/middleware/errorHandl
 | B.2 | `POST /api/candidates`: parseo multipart, validación, escritura en Prisma, guardado de fichero bajo `CV_UPLOAD_DIR` si hay CV. | Hecho |
 | B.3 | `GET /api/candidates` y `GET /api/candidates/:id` devolviendo el DTO público documentado. | Hecho |
 | B.4 | Mapeo de errores (validación, Prisma `P2002`, tamaño/MIME, 500 genérico) al formato §7 del contrato. | Hecho |
-| B.5 | CORS para `http://localhost:3000` en desarrollo (y/o documentar `proxy` en frontend). | Hecho |
+| B.5 | CORS para `http://localhost:3020` en desarrollo (y/o documentar `proxy` en frontend). | Hecho |
 | B.6 | Pruebas automatizadas mínimas (p. ej. supertest) o manuales según estándar del repo; alinear test existente de `GET /` con el mensaje real del servidor. | Hecho |
 | B.7 | Opcional: exponer OpenAPI/Swagger UI alineado con [§11](../docs/api-rest-candidatos.md). | Pendiente |
 

@@ -1,0 +1,13 @@
+---
+description: Prisma y PostgreSQL — esquema, migraciones y consultas (LTI).
+globs: backend/prisma/**
+alwaysApply: false
+---
+
+# Prisma y Postgres
+
+- Migraciones con el flujo del repo (`migrate dev` / deploy según entorno); tipos y restricciones alineados al dominio.
+- Índices y unicidad donde toque (p. ej. email); transacciones en operaciones multi-tabla; `select`/`include` explícitos.
+- `DATABASE_URL` por entorno; sin secretos en git; SQL crudo solo parametrizado.
+- US-01: modelo candidato con campos requeridos + CV (ruta/blob según arquitectura); seguir patrones existentes (p. ej. soft-delete).
+- Detalle ampliado: `.cursor/agents/backend-prisma-postgres.md`. Código en inglés; explicaciones al usuario en español.

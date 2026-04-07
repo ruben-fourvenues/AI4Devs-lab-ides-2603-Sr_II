@@ -66,7 +66,7 @@ cd frontend
 npm start
 ```
 
-The backend server will be running at http://localhost:3010, and the frontend will be available at http://localhost:3000.
+The backend server will be running at http://localhost:3010, and the frontend will be available at http://localhost:3020.
 
 ## Docker y PostgreSQL
 
@@ -162,7 +162,7 @@ cd frontend
 npm start
 ```
 
-El servidor backend estará corriendo en http://localhost:3010 y el frontend estará disponible en http://localhost:3000.
+El servidor backend estará corriendo en http://localhost:3010 y el frontend estará disponible en http://localhost:3020.
 
 ## Docker y PostgreSQL
 

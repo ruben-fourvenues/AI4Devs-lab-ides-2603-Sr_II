@@ -1,0 +1,12 @@
+---
+description: React y Shadcn UI — formularios, a11y y estados UX (LTI).
+globs: frontend/src/**/*.tsx, frontend/src/**/*.ts
+alwaysApply: false
+---
+
+# Frontend React y Shadcn
+
+- Reutilizar componentes Shadcn del proyecto; formularios con `react-hook-form` + Zod si ya es el estándar.
+- A11y: labels, errores asociados al campo, foco; diseño responsive; feedback de carga, éxito y error de red.
+- Uploads PDF/DOCX: límites de tamaño y mensajes claros; CTA visible hacia alta de candidato cuando aplique la US-01.
+- Detalle ampliado: `.cursor/agents/frontend-react-shadcn.md`. Código en inglés; explicaciones al usuario en español.

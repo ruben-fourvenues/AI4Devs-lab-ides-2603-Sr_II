@@ -12,7 +12,7 @@ Contrato acordado para implementar el ticket [01-ticket-endpoint.md](../user-sto
 | Formato de éxito | JSON `application/json`; UTF-8 |
 | Nombres en JSON | `camelCase`, alineados con Prisma (`firstName`, `workExperience`, etc.) |
 
-**CORS (desarrollo):** el backend debe permitir al menos el origen del frontend CRA (`http://localhost:3000`), método y cabeceras necesarias para `POST` multipart y `GET`. En producción, restringir orígenes por variable de entorno.
+**CORS (desarrollo):** el backend debe permitir al menos el origen del frontend CRA (`http://localhost:3020`), método y cabeceras necesarias para `POST` multipart y `GET`. En producción, restringir orígenes por variable de entorno.
 
 **Proxy (opcional):** Create React App admite `proxy` en `package.json` hacia `http://localhost:3010` para evitar CORS en desarrollo; si no se usa proxy, el cliente puede llamar a la URL absoluta del backend siempre que CORS esté bien configurado.
 

@@ -1,0 +1,13 @@
+---
+description: Backend Express/TypeScript — rutas, validación y errores seguros (LTI).
+globs: backend/src/**/*.ts
+alwaysApply: false
+---
+
+# Backend Express
+
+- Routers por recurso; validar entrada (p. ej. Zod) antes del controlador; HTTP semántico.
+- Errores: no exponer stack ni PII; logging sin datos sensibles; límites de body y timeouts para uploads.
+- CORS y cabeceras según entorno; separar controlador / servicio / acceso a datos.
+- US-01 (candidato): API coherente con formulario + fichero; respuestas claras en éxito y fallo de red/servidor.
+- Detalle ampliado: `.cursor/agents/backend-express.md`. Código en inglés; explicaciones al usuario en español.

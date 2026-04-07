@@ -32,16 +32,11 @@ const defaultValues: CandidateFormValues = {
   address: '',
   education: '',
   workExperience: '',
-  cv: undefined,
 };
-
-const cvAccept =
-  '.pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document';
 
 export function NewCandidatePage() {
   const [created, setCreated] = useState<CandidatePublic | null>(null);
   const [submitError, setSubmitError] = useState<string | null>(null);
-  const [fileInputKey, setFileInputKey] = useState(0);
 
   const {
     register,
@@ -63,15 +58,11 @@ export function NewCandidatePage() {
     formData.append('address', values.address);
     formData.append('education', values.education);
     formData.append('workExperience', values.workExperience);
-    if (values.cv) {
-      formData.append('cv', values.cv);
-    }
 
     try {
       const candidate = await createCandidate(formData);
       setCreated(candidate);
       reset(defaultValues);
-      setFileInputKey((k) => k + 1);
     } catch (e) {
       if (e instanceof CreateCandidateError) {
         setSubmitError(e.message);
@@ -86,7 +77,6 @@ export function NewCandidatePage() {
   const handleAddAnother = () => {
     setCreated(null);
     setSubmitError(null);
-    setFileInputKey((k) => k + 1);
   };
 
   return (
@@ -101,7 +91,7 @@ export function NewCandidatePage() {
         <CardHeader>
           <CardTitle>Nuevo candidato</CardTitle>
           <CardDescription>
-            Completa los datos. El CV es opcional (PDF o DOCX, máx. 10 MiB).
+            Completa los datos del candidato para registrarlo en el sistema.
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6">
@@ -239,26 +229,6 @@ export function NewCandidatePage() {
               {errors.workExperience && (
                 <p className="text-sm text-destructive" role="alert">
                   {errors.workExperience.message}
-                </p>
-              )}
-            </div>
-
-            <div className="space-y-2">
-              <Label htmlFor="cv">CV (opcional)</Label>
-              <Input
-                key={fileInputKey}
-                id="cv"
-                type="file"
-                accept={cvAccept}
-                disabled={isSubmitting}
-                {...register('cv', {
-                  setValueAs: (value: FileList | undefined) =>
-                    value?.[0] ?? undefined,
-                })}
-              />
-              {errors.cv && (
-                <p className="text-sm text-destructive" role="alert">
-                  {errors.cv.message}
                 </p>
               )}
             </div>

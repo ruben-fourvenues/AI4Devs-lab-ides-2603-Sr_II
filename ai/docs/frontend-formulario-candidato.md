@@ -41,7 +41,7 @@ Envío: `POST /api/candidates` con `multipart/form-data` (ver sección 3 de [api
 **URL base en desarrollo:** `http://localhost:3010` (puerto del README). Opciones:
 
 - **Proxy CRA:** campo `proxy` en `frontend/package.json` apuntando a `http://localhost:3010` y peticiones relativas `/api/candidates`; o
-- **URL absoluta** si CORS en el backend permite `http://localhost:3000`.
+- **URL absoluta** si CORS en el backend permite `http://localhost:3020`.
 
 ## 4. Validación en cliente (complementa servidor)
 
@@ -86,7 +86,7 @@ Alineado con [api-rest-candidatos.md](./api-rest-candidatos.md) §6–7. Los tex
 ## 8. Entorno de desarrollo y verificación manual
 
 1. Backend en `http://localhost:3010` con endpoint `POST /api/candidates` operativo (ticket endpoint).
-2. Frontend en `http://localhost:3000`; confirmar CORS o proxy.
+2. Frontend en `http://localhost:3020`; confirmar CORS o proxy.
 3. Flujo: abrir `/` → CTA → `/candidates/new` → enviar con y sin CV → comprobar 201 y mensaje de éxito; probar email duplicado (409) y fichero grande (413) si el backend los expone.
 
 ## 9. Fuera de alcance de este ticket (recordatorio)
