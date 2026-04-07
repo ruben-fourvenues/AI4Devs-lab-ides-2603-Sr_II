@@ -106,3 +106,7 @@ No hay relación con `User` en este MVP salvo que el producto exija vincular el 
 - Migración aplicada en desarrollo: `backend/prisma/migrations/20260407193056_add_candidate/` (si era la primera migración del proyecto, el SQL incluye también la tabla `User` para alinear BD vacía con el esquema).
 - Ficheros CV en disco: directorio `backend/uploads/cvs/` (contenido ignorado en git salvo `.gitkeep`).
 - Comandos útiles desde `backend/`: `npx prisma migrate dev`, `npm run prisma:generate` si existe el script, o `npx prisma generate`.
+
+## 8. Contrato HTTP (ticket endpoint)
+
+Las rutas, DTO público, validación y ejemplos `curl` para crear/listar/detalle están descritos en [api-rest-candidatos.md](./api-rest-candidatos.md) (ticket [01-ticket-endpoint.md](../user-stories/01-ticket-endpoint.md)).
