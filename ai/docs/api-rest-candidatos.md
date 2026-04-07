@@ -16,6 +16,8 @@ Contrato acordado para implementar el ticket [01-ticket-endpoint.md](../user-sto
 
 **Proxy (opcional):** Create React App admite `proxy` en `package.json` hacia `http://localhost:3010` para evitar CORS en desarrollo; si no se usa proxy, el cliente puede llamar a la URL absoluta del backend siempre que CORS esté bien configurado.
 
+**Cliente frontend (US-01):** rutas, `FormData`, validación en cliente y mapeo de errores HTTP están descritos en [frontend-formulario-candidato.md](./frontend-formulario-candidato.md).
+
 ## 2. DTO público (respuestas)
 
 No se exponen datos internos de almacenamiento del fichero (`cvStoredFileName`, `cvRelativePath`). El cliente solo recibe metadatos seguros del CV.
