@@ -18,3 +18,25 @@ model User {
   email String  @unique
   name  String?
 }
+
+model Candidate {
+  id                 Int       @id @default(autoincrement())
+  firstName          String    @db.VarChar(255)
+  lastName           String    @db.VarChar(255)
+  email              String    @unique @db.VarChar(255)
+  phone              String    @db.VarChar(64)
+  address            String    @db.Text
+  education          String    @db.Text
+  workExperience     String    @db.Text
+  cvOriginalFileName String?   @db.VarChar(255)
+  cvStoredFileName   String?   @db.VarChar(255)
+  cvRelativePath     String?   @db.VarChar(512)
+  cvMimeType         String?   @db.VarChar(127)
+  cvSizeBytes        Int?
+  cvUploadedAt       DateTime?
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+
+  @@index([createdAt])
+  @@map("candidates")
+}

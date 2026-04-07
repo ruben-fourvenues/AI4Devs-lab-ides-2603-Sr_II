@@ -1,0 +1,4 @@
+- Agentes Cursor en `.cursor/agents/`: `backend-express.md`, `backend-prisma-postgres.md`, `frontend-react-shadcn.md` (prompts breves alineados con US-01 añadir candidato).
+- Reglas `.mdc` con globs en `.cursor/rules/`: `backend-express.mdc` (`backend/src/**/*.ts`), `backend-prisma-postgres.mdc` (`backend/prisma/**`), `frontend-react-shadcn.mdc` (`frontend/src/**/*.tsx`, `frontend/src/**/*.ts`).
+- US-01 (añadir candidato) desglosada en tickets: `01-ticket-database.md` → `01-ticket-endpoint.md` → `01-ticket-frontend.md` (orden de dependencias).
+- Ticket BD US-01: fase A + B hechas — modelo `Candidate`, migración `20260407193056_add_candidate`, `backend/env.example`, `backend/uploads/cvs/`.
