@@ -3,4 +3,4 @@
 - US-01 (añadir candidato) desglosada en tickets: `01-ticket-database.md` → `01-ticket-endpoint.md` → `01-ticket-frontend.md` (orden de dependencias).
 - Ticket BD US-01: fase A + B hechas — modelo `Candidate`, migración `20260407193056_add_candidate`, `backend/env.example`, `backend/uploads/cvs/`.
 - Ticket endpoint US-01: fase A + B (excepto Swagger opcional) — API en `/api/candidates`, CORS `:3000`, tests supertest, `zod@3` por compatibilidad TS 4.9; B.7 OpenAPI pendiente.
-- Ticket frontend US-01: fase documentación hecha — `ai/docs/frontend-formulario-candidato.md`, plan A/B en `01-ticket-frontend.md`; CRA aún sin Router/Shadcn/RHF (implementación pendiente).
+- Ticket frontend US-01: documentación + implementación — Tailwind + componentes estilo Shadcn en `frontend/src/components/ui`, rutas `/` y `/candidates/new`, formulario con RHF+Zod v3, proxy CRA → `:3010`, tests en `src/App.test.tsx`; `react-router-dom@6` y `@hookform/resolvers@3` por compatibilidad Jest/CRA.

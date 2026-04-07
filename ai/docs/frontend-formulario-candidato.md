@@ -4,8 +4,8 @@ Especificación para implementar [01-ticket-frontend.md](../user-stories/01-tick
 
 ## 1. Estado actual del repositorio (abril 2026)
 
-- El `frontend` es Create React App con TypeScript; `App.tsx` sigue siendo la plantilla por defecto.
-- **No** están instalados aún: React Router, Shadcn UI, Tailwind, `react-hook-form`, Zod. La implementación del ticket deberá añadirlos según las convenciones del proyecto (ver `.cursor/rules/frontend-react-shadcn.mdc`).
+- El `frontend` es Create React App con TypeScript; rutas con `react-router-dom` v6, estilos con Tailwind 3 y componentes UI alineados con Shadcn (Radix Label/Slot, `cva`, tokens CSS en `index.css`).
+- Formulario de alta: `react-hook-form` + Zod 3 + `@hookform/resolvers` v3 (v5 rompe Jest en CRA al resolver Zod como ESM). Proxy en `frontend/package.json` hacia `http://localhost:3010` para `/api`.
 
 ## 2. Rutas y navegación (decisión para implementación)
 

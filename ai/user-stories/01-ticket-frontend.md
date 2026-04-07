@@ -45,16 +45,16 @@ La especificación técnica consolidada está en [frontend-formulario-candidato.
 
 ### Fase B — Implementación (después de la documentación)
 
-| # | Tarea | Notas |
-|---|--------|--------|
-| B.1 | Añadir enrutamiento (`react-router-dom`): rutas `/` y `/candidates/new`. | El dashboard MVP puede ser una vista mínima con CTA. |
-| B.2 | Integrar stack UI del proyecto: Tailwind + Shadcn (init según guías oficiales) y, si aplica, tema base. | El CRA actual no incluye Shadcn ni Tailwind aún. |
-| B.3 | Dependencias de formulario: `react-hook-form`, `zod`, `@hookform/resolvers`. | Alineado con reglas del repo. |
-| B.4 | Vista dashboard (`/`): botón o enlace visible hacia `/candidates/new`. | Criterio 1 US. |
-| B.5 | Página formulario: campos del mapa en doc; input archivo PDF/DOCX; validación cliente. | `multipart/form-data` hacia `POST /api/candidates`. |
-| B.6 | Cliente HTTP: `fetch` (o capa mínima) con `FormData`; manejo 201, JSON de error y errores de red. | Ver mapeo HTTP en la doc. |
-| B.7 | UX: loading en envío, mensaje de éxito, mensajes de error; layout responsive básico. | Criterios 5–7 US. |
-| B.8 | (Opcional) Tests RTL del formulario o del flujo de validación. | Según tiempo del sprint. |
+| # | Tarea | Estado | Notas |
+|---|--------|--------|--------|
+| B.1 | Añadir enrutamiento (`react-router-dom`): rutas `/` y `/candidates/new`. | Hecho | `BrowserRouter` en `index.tsx`, `Routes` en `App.tsx`. |
+| B.2 | Integrar stack UI: Tailwind + componentes estilo Shadcn. | Hecho | `tailwind.config.js`, `src/components/ui/*`. |
+| B.3 | Dependencias de formulario: `react-hook-form`, `zod`, `@hookform/resolvers`. | Hecho | Resolvers v3 por Jest/CRA. |
+| B.4 | Vista dashboard (`/`): CTA hacia `/candidates/new`. | Hecho | `DashboardPage.tsx`. |
+| B.5 | Página formulario + archivo + validación cliente. | Hecho | `NewCandidatePage.tsx`, `candidateFormSchema.ts`. |
+| B.6 | Cliente HTTP `fetch` + `FormData`. | Hecho | `api/candidates.ts`. |
+| B.7 | Loading, éxito, error, responsive. | Hecho | Alertas, `isSubmitting`, layout `max-w` + grid. |
+| B.8 | Tests RTL básicos. | Hecho | `src/App.test.tsx` (dashboard + ruta formulario). |
 
 ## Notas para profundizar antes de ejecutar
 
